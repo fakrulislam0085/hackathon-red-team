@@ -45,7 +45,7 @@ Restart Claude Code (or run `/reload-plugins`) and you have it. To update later:
 
 You get back a ranking out of 100, one pick, the scope for the happy path, every criterion mapped to a slide or demo moment, and the 5 hardest jury questions with answers.
 
-Want to try it first? Copy [`examples/sample-hackathon/`](examples/sample-hackathon/) (a made-up event with two made-up ideas) and run ideas mode on it.
+Want to see it first? [`examples/sample-hackathon/`](examples/sample-hackathon/) is a made-up event with two made-up ideas, and [`red-team-ideas-output.md`](examples/sample-hackathon/red-team-ideas-output.md) is the unedited result of a real ideas-mode run on it (8 agents, about 2.5 minutes). Copy the folder and run it yourself.
 
 ---
 
