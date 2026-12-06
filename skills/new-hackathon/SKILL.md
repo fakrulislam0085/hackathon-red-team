@@ -1,6 +1,6 @@
 ---
 name: new-hackathon
-description: "Sets up a new hackathon before it starts: the folder with docs/hackathon-brief.md (rules, judging criteria with weights, yes/no checks, deliverables, deadlines, a section for changes announced on the day), docs/STRATEGY.md (long or short format, timeline, who does what, freeze and submit times), docs/research.md (past winners and what they built, the judges: background, technical or business, the pitch they want), docs/ideas.md, builds/ and drafts/, a .gitignore, and git init. Use when the user says 'new hackathon', 'set up the hackathon', 'we have a hackathon on <date>', or pastes a hackathon's page, rules or brief."
+description: "Sets up a new hackathon before it starts: the folder with docs/hackathon-brief.md (rules, judging criteria with weights, yes/no checks, deliverables, deadlines, a section for changes announced on the day), docs/STRATEGY.md (how the team builds, timeline, who does what, freeze and submit times), docs/research.md (past winners and what they built, the judges: background, technical or business, the pitch they want), docs/ideas.md, builds/ and drafts/, a .gitignore, and git init. Use when the user says 'new hackathon', 'set up the hackathon', 'we have a hackathon on <date>', or pastes a hackathon's page, rules or brief."
 ---
 
 # New hackathon setup
@@ -8,17 +8,16 @@ description: "Sets up a new hackathon before it starts: the folder with docs/hac
 The templates are in `templates/` next to this file. Copy them; don't retype them.
 
 ## 1 · Ask (one message, only what's missing)
-- Name, date, place, the track if known, and **how many hours** the building part lasts.
+- Name, date, place, the track if known, and the start, freeze and deadline times if known.
 - Who is on the team.
 - The event page link, or the rules and brief if already out. If not out yet, set up with `[FILL at kick-off]` and continue.
 
 Never guess a date, a time, a criterion or a weight: unknown = `[FILL]`.
 
-## 2 · Pick the format
-- **Long** (about 8 hours of building or more): everyone builds their own version, then the red team's **compare** mode picks the base and the best parts to merge. More ideas get tried.
-- **Short** (under about 8 hours): there is no time for parallel versions. Build **one** version together, each person owns a part (back end, front end + demo, pitch). Skip compare mode, and use quick runs.
-
-Say which one you picked and why, in one line. The team can override it. Keep only that format's timeline in STRATEGY.md.
+## 2 · How will the team build?
+Two ways. **The team decides**, usually at kick-off; don't decide for them. Put both timelines in STRATEGY.md until they choose.
+- **Separate versions:** everyone builds the chosen idea alone, then the red team's **compare** mode picks the base and the best parts to merge. More ideas tried; costs time to compare and merge.
+- **One version:** the team builds one version together, each person owns a part (back end, front end + demo, pitch). A finished demo sooner; fewer ideas tried. No compare mode.
 
 ## 3 · Make the folder
 In the current folder (or where the user says), create `<YYYY-MM-DD> <Hackathon name>/`:
@@ -26,10 +25,10 @@ In the current folder (or where the user says), create `<YYYY-MM-DD> <Hackathon 
 <YYYY-MM-DD> <Hackathon name>/
 ├── docs/
 │   ├── hackathon-brief.md   ← templates/hackathon-brief.md, filled with what is known
-│   ├── STRATEGY.md          ← templates/STRATEGY.md, with the chosen format's timeline
+│   ├── STRATEGY.md          ← templates/STRATEGY.md
 │   ├── research.md          ← templates/research.md, filled in step 4
 │   └── ideas.md             ← templates/ideas.md, written at kick-off
-├── builds/<member>/          ← long format only: one empty folder per member (lowercase first name)
+├── builds/<member>/          ← for separate versions: one empty folder per member (lowercase first name)
 ├── drafts/                   ← case-study challenges: <member>.md
 └── .gitignore                ← templates/gitignore (keeps docs/research.md private)
 ```
@@ -49,6 +48,6 @@ Fill `docs/research.md` with web research, before any idea is picked. If you can
 - Put the questions for the organisers at the bottom (team size, IP rules, hardware, what is due when, who judges).
 
 ## 6 · Hand back
-The folder tree, the format picked, the research findings (past winners, judges: technical or business, what that means for the pitch), what is still `[FILL]`, and the next steps:
+The folder tree, the research findings (past winners, judges: technical or business, what that means for the pitch), what is still `[FILL]`, and the next steps:
 - "At kick-off: paste the rules, criteria and brief into docs/hackathon-brief.md, write the ideas in docs/ideas.md, then say 'run the red team in ideas mode'."
 - "If the organisers change anything on the day (deadline, deliverables), write it at the top of the brief under 'Changes announced during the event'. The red team follows it."

@@ -1,6 +1,6 @@
 ---
 name: red-team
-description: "How and when to run the hackathon red team: the workflow hackathon-red-team:red-team in 4 modes (ideas, compare, build, final) with the jury-scorer, devils-advocate, failure-hunter and submission-guard agents, quick runs for short hackathons, what to do when the organisers change a rule on the day, how to run it without workflows, and how to read the result. Use when the user says 'red team', 'attack our idea/build', 'which build is best', 'compare the builds', 'are we ready to submit', 'score us like the jury'."
+description: "How and when to run the hackathon red team: the workflow hackathon-red-team:red-team in 4 modes (ideas, compare, build, final) with the jury-scorer, devils-advocate, failure-hunter and submission-guard agents, quick runs when time is tight, what to do when the organisers change a rule on the day, how to run it without workflows, and how to read the result. Use when the user says 'red team', 'attack our idea/build', 'which build is best', 'compare the builds', 'are we ready to submit', 'score us like the jury'."
 ---
 
 # Hackathon red team
@@ -15,7 +15,7 @@ The red team attacks the team's ideas, builds and submission **the way the jury 
 | When | Needs | Say | Gives |
 |---|---|---|---|
 | After kick-off | `docs/ideas.md` (or pass the ideas) | "run the red team in **ideas** mode" | Ranked ideas /100, one pick, criteria → proof map, hardest questions |
-| Solo builds done (long format only) | `builds/<name>/` per member (or `drafts/<name>.md`) | "run the red team in **compare** mode" | Matrix, the base build, a graft list (with credits), fixes before the freeze |
+| Solo builds done (if the team built separate versions) | `builds/<name>/` per member (or `drafts/<name>.md`) | "run the red team in **compare** mode" | Matrix, the base build, a graft list (with credits), fixes before the freeze |
 | Before the feature freeze | the build | "run the red team in **build** mode" | Score now and after fixes, demo killers, fix list by points per minute |
 | 30–45 min before the deadline | everything pushed and uploaded | "run the red team in **final** mode" | Deadline used, pass/fail checklist, last jury score |
 
@@ -26,7 +26,7 @@ The red team attacks the team's ideas, builds and submission **the way the jury 
 | `mode` | `ideas`, `compare`, `build` (default), `final` |
 | `root` | the hackathon folder. Default: the current folder, or its newest subfolder that has a brief |
 | `note` | anything new: "deadline moved to 16:30", "no README needed, upload anything to the folder", "the judges are investors". It overrides the brief where they disagree |
-| `quick: true` | fewer agents, about half the time and cost. For short hackathons or a fast re-check |
+| `quick: true` | fewer agents, about half the time and cost. When time is tight, or for a fast re-check |
 | `attackers` | exactly which agents attack, e.g. `["jury-scorer"]` |
 | `ideas`, `builds`, `files` | the targets, instead of finding them in the folder |
 | `agentDir` | a folder with your own copies of the agent `.md` files |

@@ -1,6 +1,6 @@
 ---
 name: playbook
-description: "The whole hackathon playbook: what to do before the event (setup, research the past winners and the judges), at kick-off, while building (long format with solo builds and compare, or short format with one shared build), before the feature freeze and before the deadline, and which red-team mode or skill does each job. Use when the user says 'hackathon', 'we have a hackathon', 'what's our plan', 'what do we do next' during an event, or 'the organisers changed the rules/deadline'."
+description: "The whole hackathon playbook: what to do before the event (setup, research the past winners and the judges), at kick-off, while building (separate versions then compare, or one shared version: the team decides), before the feature freeze and before the deadline, and which red-team mode or skill does each job. Use when the user says 'hackathon', 'we have a hackathon', 'what's our plan', 'what do we do next' during an event, or 'the organisers changed the rules/deadline'."
 ---
 
 # Hackathon playbook
@@ -10,13 +10,13 @@ If a hackathon folder exists, read its `docs/hackathon-brief.md` and `docs/STRAT
 ## Where are we → what to do
 | Moment | Do | Tool |
 |---|---|---|
-| Days before | Make the folder, brief, strategy; pick **long** or **short** format | skill `new-hackathon` |
+| Days before | Make the folder, brief and strategy | skill `new-hackathon` |
 | Days before | **Research first:** past winners and what they built, the judges (technical or business?), the pitch this jury wants | skill `new-hackathon`, step 4 → `docs/research.md` |
 | Kick-off (first 20–30 min) | Paste rules, criteria (word for word, with weights) and brief into `docs/hackathon-brief.md`; write 2–4 idea options in `docs/ideas.md` | |
-| Idea pick | Rank the ideas on the real criteria | red team, mode `ideas` |
-| Build · **long format** | Each person builds the chosen idea ALONE in `builds/<name>/`. No peeking | |
-| Solo builds done · long | Rank them, pick the base, list the best parts of the others to merge | red team, mode `compare` |
-| Build · **short format** | One build together, each person owns a part. Skip compare | |
+| Idea pick | Rank the ideas on the real criteria. The team also decides how to build: separate versions or one version | red team, mode `ideas` |
+| Build · **separate versions** | Each person builds the chosen idea ALONE in `builds/<name>/`. No peeking | |
+| Solo builds done | Rank them, pick the base, list the best parts of the others to merge | red team, mode `compare` |
+| Build · **one version** | One build together, each person owns a part. No compare | |
 | Before the feature freeze | Attack the build; fix demo killers first | red team, mode `build` |
 | After the freeze | Rebuild every slide that makes a claim (what it does, numbers, demo flow) from the final README | |
 | Pitch | Facts sheet where every number has a source → script → deck → timed rehearsal → hard-questions sheet | |
@@ -31,8 +31,8 @@ Deadlines move, deliverables change, "just upload anything to this folder". The 
 
 The red team reads that section first and follows it over the original rules. If you skip this, it will judge you against rules that no longer apply.
 
-## Short on time?
-- Use the **short format** (one build, split by role). Solo builds and compare mode cost about half the day, which is fine for 24 hours, not for 4.
+## Time is tight?
+- Remember that separate versions need time to compare and merge: count it in the timeline. Whether that's worth it is the team's call.
 - Use **quick runs**: `{ "mode": "build", "quick": true }` runs fewer agents (about half the time and cost).
 - Or call one agent for one question: "use the jury-scorer agent on our README".
 

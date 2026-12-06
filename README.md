@@ -10,7 +10,7 @@ We built it for our own hackathon team (Token Mafia, students at Politecnico di 
 1. [Install](#install)
 2. [How it runs your hackathon](#how-it-runs-your-hackathon)
 3. [Quick start](#quick-start)
-4. [Long or short hackathon?](#long-or-short-hackathon)
+4. [One version or separate versions?](#one-version-or-separate-versions)
 5. [The red team: 4 modes](#the-red-team-4-modes)
 6. [When the organisers change the rules](#when-the-organisers-change-the-rules)
 7. [The agents](#the-agents)
@@ -48,8 +48,8 @@ Restart Claude Code (or run `/reload-plugins`). To update later: `/plugin market
 ```
  BEFORE                  KICK-OFF                BUILD                          BEFORE THE FREEZE      LAST 45 MIN
  ──────                  ────────                ─────                          ─────────────────      ───────────
- set up the folder   →   paste the brief    →    long:  solo builds → compare → red team: build   →   red team: final
- research winners        write 2–4 ideas         short: one build, split roles   fix demo killers       submit 15 min early
+ set up the folder   →   paste the brief    →    separate: solo → compare      → red team: build   →   red team: final
+ research winners        write 2–4 ideas         or one version, split roles     fix demo killers       submit 15 min early
  and judges              red team: ideas
 ```
 
@@ -57,7 +57,7 @@ Restart Claude Code (or run `/reload-plugins`). To update later: `/plugin market
 |---|---|---|
 | **Days before** | Tell Claude the event, date, team and length | Makes the folder and templates. Researches **past winners and what they built**, and **the judges**: their background, the tech they know, and whether they're technical or business people. Proposes the plan and the pitch angle. |
 | **Kick-off** | Paste the rules and judging criteria (with weights) into the brief; write 2–4 ideas | **Ideas mode:** ranks the ideas on the real criteria, picks one, maps every criterion to a slide or demo moment |
-| **Building** | Build (alone, then compare; or together) | **Compare mode** (long format): picks the best build and lists the best parts of the others to merge |
+| **Building** | Build separate versions, or one version together: your choice | **Compare mode** (separate versions): picks the best build and lists the best parts of the others to merge |
 | **Before the freeze** | Stop adding features | **Build mode:** demo killers first, then fixes ranked by points per minute |
 | **Last 45 minutes** | Push, upload, check links | **Final mode:** the deadline it's using, a pass/fail checklist, and a last jury score |
 
@@ -68,17 +68,17 @@ Not sure where you are? Ask "what do we do next?" and the `playbook` skill tells
 ## Quick start
 
 1. **Set up.** In Claude Code, in the folder where you keep your hackathon work:
-   > set up a new hackathon: *&lt;name&gt;*, *&lt;date&gt;*, *&lt;hours&gt;* hours, team *&lt;names&gt;*
+   > set up a new hackathon: *&lt;name&gt;*, *&lt;date&gt;*, team *&lt;names&gt;*
 
    You get:
    ```
    2026-03-14 Campus Food Waste Hack/
    ├── docs/
    │   ├── hackathon-brief.md   ← rules, criteria WITH weights, checks, deadlines, changes on the day
-   │   ├── STRATEGY.md          ← format, timeline, who does what, feature freeze, submit time
+   │   ├── STRATEGY.md          ← how you build, timeline, who does what, feature freeze, submit time
    │   ├── research.md          ← past winners, judges, the pitch this jury wants (kept out of git)
    │   └── ideas.md             ← one "## Idea N · name" per option
-   ├── builds/<member>/          ← long format: one folder per person
+   ├── builds/<member>/          ← separate versions: one folder per person
    ├── drafts/                   ← case-study challenges
    └── .gitignore
    ```
@@ -90,17 +90,18 @@ Not sure where you are? Ask "what do we do next?" and the `playbook` skill tells
 
 ---
 
-## Long or short hackathon?
+## One version or separate versions?
 
-Our own way of working, where everyone builds their own version and the red team picks the best, takes time. It's great at a 24-hour event and wrong at a 4-hour one. So there are two formats, and the setup skill picks one from the length you give it.
+There are two ways to build, and **the team decides at kick-off**. The red team works with both.
 
-| | **Long format** (about 8 h of building or more) | **Short format** (under about 8 h) |
+| | **Separate versions** | **One version** |
 |---|---|---|
-| Building | Everyone builds the chosen idea **alone**, then **compare mode** picks the base and the best parts to merge | **One build together**, each person owns a part (back end · front end + demo · pitch) |
-| Red team runs | ideas → compare → build → final | ideas → build → final, with `quick: true` |
-| Why | More ideas tried, best parts merged | No time lost on parallel versions and merging |
+| How | Everyone builds the chosen idea **alone**, then **compare mode** picks the base and the best parts of the others to merge | The team builds **one version together**, each person owns a part (e.g. back end · front end + demo · pitch) |
+| You get | More ideas tried, the best parts of each merged | A finished demo sooner, no merging |
+| It costs | Time to compare and merge | Fewer ideas tried |
+| Red team runs | ideas → compare → build → final | ideas → build → final |
 
-**Quick runs** use fewer agents, at about half the time and cost: `{ "mode": "build", "quick": true }`. Or ask one agent one question: "use the jury-scorer agent on our README".
+Write the choice in `docs/STRATEGY.md`; the template has a timeline for each. When time is tight, **quick runs** use fewer agents at about half the time and cost: `{ "mode": "build", "quick": true }`. Or ask one agent one question: "use the jury-scorer agent on our README".
 
 ---
 
@@ -109,7 +110,7 @@ Our own way of working, where everyone builds their own version and the red team
 | When | Mode | Needs | You get |
 |---|---|---|---|
 | After kick-off | **ideas** | `docs/ideas.md` | Ideas ranked /100, one pick, scope, criteria → proof map, hardest questions |
-| Solo builds done (long format) | **compare** | `builds/<name>/` per person | A matrix, the base build to keep, a graft list of the best parts of the others (with who to credit), fixes |
+| Solo builds done (separate versions) | **compare** | `builds/<name>/` per person | A matrix, the base build to keep, a graft list of the best parts of the others (with who to credit), fixes |
 | Before the feature freeze | **build** (default) | the build | Score now and after fixes, demo killers, fix list by points per minute |
 | 30–45 min before the deadline | **final** | everything pushed | Deadline used, pass/fail submission checklist, a last jury score |
 
@@ -180,7 +181,7 @@ Read this before you trust a verdict.
 
 1. **It's only as good as your brief.** It scores what's written in `docs/hackathon-brief.md`. Wrong weights or old rules mean a wrong verdict. Keep the "changes" section up to date ([see above](#when-the-organisers-change-the-rules)).
 2. **It can still be too strict.** The agents are told not to invent rules, and the referee drops attacks that do. But read every ❌ and ask "does the brief really say that?" If it doesn't, ignore it, and add "no rule" to the brief so the next run knows.
-3. **The long format costs time.** Solo builds plus compare take about half the day. At a short hackathon, use the short format and quick runs.
+3. **Separate versions cost time.** Comparing and merging takes a real slice of the day. Count it in your timeline, and use quick runs when time is tight.
 4. **It can't see your app.** The agents read code and files. They don't click through your UI, run your live demo, or open links logged out. Final mode lists what you must check by hand.
 5. **Research can be wrong or out of date.** Every fact in `research.md` has a link: check it before you quote it in a pitch. The same goes for competitor names the agents bring up.
 6. **A score is an estimate, not a prediction.** Real juries are people. Use the score to rank options and fixes, not to forecast a prize.
@@ -219,7 +220,7 @@ quick: { ideas: ['jury-scorer'], compare: ['jury-scorer', 'failure-hunter'], bui
 
 **6. The verdict and pick rules.** The referee and lead prompts are in `workflows/red-team.js`: the pick rules for compare mode (checks passed → hard to break → score → easiest to finish), the sections of each verdict, and what counts as a "wrong" attack.
 
-**7. Your timeline and format.** Edit `skills/new-hackathon/templates/STRATEGY.md` for your own long and short timelines. Our rules: submit at least 15 minutes before the deadline, and run final mode 30–45 minutes before it.
+**7. Your timeline and format.** Edit `skills/new-hackathon/templates/STRATEGY.md` for your own timelines. Our rules: submit at least 15 minutes before the deadline, and run final mode 30–45 minutes before it.
 
 ---
 

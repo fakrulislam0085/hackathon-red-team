@@ -12,7 +12,7 @@
       "name": "hackathon-red-team",
       "source": "./",
       "description": "A red team of AI agents that attacks your hackathon idea, build and submission the way the jury will, before the jury does. Set-up and research before the event, four red-team agents and a 4-mode workflow (ideas, compare, build, final) during it, a submission check at the end. Read-only.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "category": "productivity",
       "keywords": ["hackathon", "red-team", "agents", "workflow"]
     }

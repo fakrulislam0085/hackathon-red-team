@@ -1,7 +1,7 @@
 export const meta = {
   name: 'red-team',
   description: 'Hackathon red team: attack the ideas, the solo builds, the chosen build or the final submission with the jury-scorer, devils-advocate and failure-hunter agents (submission-guard in final mode), referee the attacks, then rank, pick and list the fixes. Read-only.',
-  whenToUse: 'Four moments of a hackathon, when the team asks for it: after kick-off on the idea options (mode "ideas"), when the solo builds are done (mode "compare": ranks builds/<name>/ and picks the base + a graft list), before the feature freeze (mode "build", default), ~45 min before the deadline (mode "final"). Args: { root?: "<hackathon folder, the one with docs/hackathon-brief.md>" (default: found from the current folder), mode?: "ideas" | "compare" | "build" | "final", ideas?: ["idea text", ...], builds?: ["<full path>", ...], files?: ["<full path>", ...], note?: "..." (e.g. a rule change announced on the day), quick?: true (fewer agents, for short hackathons), attackers?: ["agent-name", ...] (exactly which agents attack), agentDir?: "<folder with your own agent .md files>" }',
+  whenToUse: 'Four moments of a hackathon, when the team asks for it: after kick-off on the idea options (mode "ideas"), when the solo builds are done (mode "compare": ranks builds/<name>/ and picks the base + a graft list), before the feature freeze (mode "build", default), ~45 min before the deadline (mode "final"). Args: { root?: "<hackathon folder, the one with docs/hackathon-brief.md>" (default: found from the current folder), mode?: "ideas" | "compare" | "build" | "final", ideas?: ["idea text", ...], builds?: ["<full path>", ...], files?: ["<full path>", ...], note?: "..." (e.g. a rule change announced on the day), quick?: true (fewer agents, when time is tight), attackers?: ["agent-name", ...] (exactly which agents attack), agentDir?: "<folder with your own agent .md files>" }',
   phases: [
     { title: 'Find', detail: 'the hackathon folder, then the ideas, builds or files to attack' },
     { title: 'Attack', detail: 'red team agents in parallel' },
@@ -26,7 +26,7 @@ const SETTINGS = {
     build: ['jury-scorer', 'devils-advocate', 'failure-hunter'],
   },
   final: ['submission-guard', 'jury-scorer'], // final mode: the checklist + a last jury score
-  quick: {                               // args.quick = true: fewer agents, about half the time and cost (short hackathons)
+  quick: {                               // args.quick = true: fewer agents, about half the time and cost (when time is tight)
     ideas: ['jury-scorer'],
     compare: ['jury-scorer', 'failure-hunter'],
     build: ['jury-scorer', 'failure-hunter'],
