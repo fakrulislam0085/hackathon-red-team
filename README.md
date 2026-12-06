@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/hero.png" alt="Hackathon Red Team: setup and research before the event, a red team of AI agents during it, a submission check at the end" width="100%"></p>
+
 # Hackathon Red Team
 
 **A red team of AI agents that attacks your hackathon idea, build and submission the way the jury will, before the jury does.**

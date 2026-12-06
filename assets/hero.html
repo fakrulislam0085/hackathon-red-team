@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Source of assets/hero.png. Edit, then re-render at 1600x800, device scale 2. -->
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=JetBrains+Mono:wght@400;500&display=block" rel="stylesheet">
+<style>
+  html,body{margin:0;background:#0d0d0d}
+  svg{display:block}
+  .serif{font-family:'Instrument Serif',serif;fill:#ecebe6}
+  .mono{font-family:'JetBrains Mono',monospace}
+  .cap{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;fill:#8d8d8d}
+  .t{font-family:'JetBrains Mono',monospace;font-size:15px;fill:#ecebe6;text-anchor:middle;font-weight:500}
+  .s{font-family:'JetBrains Mono',monospace;font-size:10.5px;fill:#959595;text-anchor:middle}
+  .plane{fill:rgba(255,255,255,0.012);stroke:#5d5d5d;stroke-width:1.2}
+  .box{fill:#121212;stroke:#cfcfcf;stroke-width:1.2}
+  .hot{fill:#160f0c;stroke:#e0603a;stroke-width:1.4}
+  .ht{fill:#f08a62}
+  .ln{stroke:#9c9c9c;stroke-width:1.1;fill:none}
+  .lnh{stroke:#e0603a;stroke-width:1.3;fill:none}
+  .dash{stroke-dasharray:4 4}
+</style></head>
+<body>
+<svg width="1600" height="800" viewBox="0 0 1600 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#1d1d1d"/></pattern>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#bdbdbd" stroke-width="1.4"/></marker>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#e0603a" stroke-width="1.6"/></marker>
+  </defs>
+  <rect width="1600" height="800" fill="#0d0d0d"/>
+  <rect width="1600" height="800" fill="url(#dots)"/>
+
+  <!-- ===== Title ===== -->
+  <text class="serif" x="70" y="350" font-size="128">Hackathon</text>
+  <text class="serif" x="70" y="480" font-size="128">Red Team</text>
+  <text class="mono" x="74" y="545" font-size="19" fill="#a8a8a8">Your own jury, before the real one.</text>
+  <text class="cap" x="74" y="700">CLAUDE CODE PLUGIN · 4 AGENTS · 4 MODES · READ-ONLY · MIT</text>
+
+  <!-- ===== Plane 1: before ===== -->
+  <polygon class="plane" points="780,40 1500,40 1560,250 720,250"/>
+  <text class="cap" x="800" y="64">01 · BEFORE THE EVENT</text>
+  <text class="cap" x="1480" y="64" text-anchor="end">SETUP + RESEARCH</text>
+  <rect class="box" x="820" y="128" width="180" height="58" rx="3"/>
+  <text class="t" x="910" y="153">Brief</text><text class="s" x="910" y="172">rules · criteria · weights</text>
+  <rect class="box" x="1040" y="128" width="180" height="58" rx="3"/>
+  <text class="t" x="1130" y="153">Research</text><text class="s" x="1130" y="172">past winners · the judges</text>
+  <rect class="box" x="1260" y="128" width="180" height="58" rx="3"/>
+  <text class="t" x="1350" y="153">Strategy</text><text class="s" x="1350" y="172">timeline · who does what</text>
+  <line class="ln" x1="1000" y1="157" x2="1038" y2="157" marker-end="url(#a)"/>
+  <line class="ln" x1="1220" y1="157" x2="1258" y2="157" marker-end="url(#a)"/>
+  <text class="mono" x="1440" y="228" font-size="11" fill="#e0603a" text-anchor="end">⚠ CHANGES ANNOUNCED ON THE DAY OVERRIDE THE BRIEF</text>
+
+  <!-- ===== Plane 2: during ===== -->
+  <polygon class="plane" points="760,280 1520,280 1590,530 690,530"/>
+  <text class="cap" x="900" y="304">02 · DURING · THE RED TEAM</text>
+  <text class="cap" x="1500" y="304" text-anchor="end">IDEAS · COMPARE · BUILD</text>
+  <rect class="box" x="742" y="384" width="158" height="56" rx="3"/>
+  <text class="t" x="821" y="408">Your idea</text><text class="s" x="821" y="427">or your build</text>
+  <rect class="box" x="960" y="328" width="180" height="44" rx="3"/>
+  <text class="t" x="1050" y="348">jury-scorer</text><text class="s" x="1050" y="364">scores the real criteria</text>
+  <rect class="box" x="960" y="390" width="180" height="44" rx="3"/>
+  <text class="t" x="1050" y="410">devils-advocate</text><text class="s" x="1050" y="426">"why not just ChatGPT?"</text>
+  <rect class="box" x="960" y="452" width="180" height="44" rx="3"/>
+  <text class="t" x="1050" y="472">failure-hunter</text><text class="s" x="1050" y="488">demo killers · leaked keys</text>
+  <path class="ln" d="M900,412 C930,412 930,350 958,350" marker-end="url(#a)"/>
+  <line class="ln" x1="900" y1="412" x2="958" y2="412" marker-end="url(#a)"/>
+  <path class="ln" d="M900,412 C930,412 930,474 958,474" marker-end="url(#a)"/>
+  <rect class="box" x="1196" y="384" width="150" height="56" rx="3"/>
+  <text class="t" x="1271" y="408">Referee</text><text class="s" x="1271" y="427">drops wrong attacks</text>
+  <path class="ln" d="M1140,350 C1170,350 1168,412 1194,412" marker-end="url(#a)"/>
+  <line class="ln" x1="1140" y1="412" x2="1194" y2="412" marker-end="url(#a)"/>
+  <path class="ln" d="M1140,474 C1170,474 1168,412 1194,412" marker-end="url(#a)"/>
+  <rect class="hot" x="1390" y="384" width="142" height="56" rx="3"/>
+  <text class="t ht" x="1461" y="408">Verdict</text><text class="s" x="1461" y="427" fill="#c97a5c">fixes by points/min</text>
+  <line class="lnh" x1="1346" y1="412" x2="1388" y2="412" marker-end="url(#ah)"/>
+  <text class="cap" x="742" y="515">IN PARALLEL · NEVER INVENTS NUMBERS · NEVER EDITS YOUR CODE</text>
+
+  <!-- ===== Plane 3: final ===== -->
+  <polygon class="plane" points="740,560 1540,560 1580,770 700,770"/>
+  <text class="cap" x="760" y="584">03 · LAST 45 MINUTES · FINAL</text>
+  <text class="cap" x="1460" y="584" text-anchor="end">NO LOSING ON A TECHNICALITY</text>
+  <rect class="box" x="762" y="636" width="190" height="58" rx="3"/>
+  <text class="t" x="857" y="661">Deadline used</text><text class="s" x="857" y="680">17:30 · changed at 11:40</text>
+  <rect class="box" x="996" y="636" width="200" height="58" rx="3"/>
+  <text class="t" x="1096" y="661">submission-guard</text><text class="s" x="1096" y="680">checklist · no made-up rules</text>
+  <rect class="box" x="1240" y="636" width="150" height="58" rx="3"/>
+  <text class="t" x="1315" y="661">Last score</text><text class="s" x="1315" y="680">as the jury sees it</text>
+  <rect class="hot" x="1430" y="636" width="116" height="58" rx="3"/>
+  <text class="t ht" x="1488" y="661">SUBMIT</text><text class="s" x="1488" y="680" fill="#c97a5c">15 min early</text>
+  <line class="ln" x1="952" y1="665" x2="994" y2="665" marker-end="url(#a)"/>
+  <line class="ln" x1="1196" y1="665" x2="1238" y2="665" marker-end="url(#a)"/>
+  <line class="lnh" x1="1390" y1="665" x2="1428" y2="665" marker-end="url(#ah)"/>
+  <text class="cap" x="762" y="745">CHECKS ONLY THE RULES THE ORGANISERS REALLY SET</text>
+
+  <!-- ===== Connectors between planes ===== -->
+  <line class="ln dash" x1="860" y1="186" x2="860" y2="382" marker-end="url(#a)"/>
+  <line class="lnh dash" x1="1488" y1="440" x2="1488" y2="634" marker-end="url(#ah)"/>
+</svg>
+</body></html>
