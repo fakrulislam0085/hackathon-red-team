@@ -1,6 +1,6 @@
 {
   "name": "hackathon-red-team",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A red team of AI agents that attacks your hackathon idea, build and submission the way the jury will, before the jury does. Four agents (jury scorer, devil's advocate, failure hunter, submission guard) and a 4-mode workflow: ideas, compare, build, final. Read-only.",
   "author": {
     "name": "Fakhrul Islam",

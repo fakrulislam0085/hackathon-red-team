@@ -1,6 +1,11 @@
 # Campus Food Waste Hack · Sat 14 Mar 2026 · a university campus
 Source: FICTIONAL EXAMPLE. This event, its rules and its jury are made up to show how a brief should look. Replace everything with your own hackathon's text.
 
+## ⚠ Changes announced during the event (newest first: these OVERRIDE everything below)
+| When we heard it | What changed | Who said it |
+|---|---|---|
+| | (none yet) | |
+
 ## Deliverables and deadlines
 | What | Format / limit | Due |
 |---|---|---|

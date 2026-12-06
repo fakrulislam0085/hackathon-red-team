@@ -8,3 +8,5 @@ __pycache__/
 state/
 .DS_Store
 *.log
+# private: it profiles the judges
+docs/research.md
