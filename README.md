@@ -140,7 +140,7 @@ Workflow hackathon-red-team:red-team  { "mode": "final", "note": "deadline moved
 
 ## When the organisers change the rules
 
-Organisers change things on the day: "we give you 30 more minutes", "no repo needed, just upload to this folder", "pitches are 2 minutes, not 3". The red team follows rules strictly. If it doesn't know about a change, it judges you against rules that no longer apply.
+Organisers change things on the day: "we give you 30 more minutes", "no repo needed, just upload to this folder", "pitches are 2 minutes, not 3". The red team follows rules strictly. **If it doesn't know about a change, it judges you against rules that no longer apply.**
 
 **What to do, the moment you hear a change:**
 1. Write it at the top of `docs/hackathon-brief.md`, under **"⚠ Changes announced during the event"**, with the time:
