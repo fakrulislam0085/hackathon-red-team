@@ -188,7 +188,7 @@ Read this before you trust a verdict.
 5. **Research can be wrong or out of date.** Every fact in `research.md` has a link: check it before you quote it in a pitch. The same goes for competitor names the agents bring up.
 6. **A score is an estimate, not a prediction.** Real juries are people. Use the score to rank options and fixes, not to forecast a prize.
 7. **It costs tokens.** A full run is 4–12 agents. Use quick runs or single agents for small re-checks.
-8. **The workflow needs Claude Code with workflow support.** Without it, the skills and agents still work by hand ([Without workflows](#without-workflows)).
+8. **The workflow runs in Claude Code only.** On an old version, run `claude update` first. Other AI coding tools that read skills (Codex, Cursor, ...) can't run the workflow, but the skills and agents still work there by hand ([Without workflows](#without-workflows)).
 
 Found another limit? [Open an issue](https://github.com/fakrulislam0085/hackathon-red-team/issues).
 
@@ -227,7 +227,7 @@ quick: { ideas: ['jury-scorer'], compare: ['jury-scorer', 'failure-hunter'], bui
 ---
 
 ## Without workflows
-If your Claude Code has no workflow support, ask Claude to "run the red team by hand in ideas mode". The `red-team` skill explains how to start the attackers in parallel, referee them and write the verdict.
+On an old version of Claude Code, or in another AI coding tool, ask the assistant to "run the red team by hand in ideas mode". The `red-team` skill explains how to start the attackers in parallel, referee them and write the verdict.
 
 ---
 
